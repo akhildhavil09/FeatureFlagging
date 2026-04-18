@@ -1,0 +1,15 @@
+name = "feature-flags"
+main = "src/worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "FLAGS_KV"
+id = "f1bb25dfd775430b80d263eef344e131"
+
+[[durable_objects.bindings]]
+name = "FLAG_STATE"
+class_name = "FlagState"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["FlagState"]

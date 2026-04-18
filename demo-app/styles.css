@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: white;
+  color: #1d1f23;
+  transition: background 0.3s;
+}
+
+.navbar {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  color: #1d0d00;
+  transition: color 0.3s;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #374151;
+}
+
+#theme-toggle {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #f38020;
+  color: white;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 420px;
+  margin: 80px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+button.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background: #f38020;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.signup-btn:hover {
+  background: #d4650a;
+}
+
+.variant-label {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+
+/* DARK MODE */
+
+body.dark {
+  background: #0b0f19;
+  color: #e5e7eb;
+}
+
+body.dark .navbar {
+  background: #111827;
+  border-bottom: 1px solid #374151;
+}
+
+body.dark .logo {
+  color: #f38020;
+}
+
+body.dark nav a {
+  color: #d1d5db;
+}
+
+body.dark .container {
+  background: #111827;
+}
+
+body.dark input {
+  background: #1f2937;
+  color: white;
+  border: 1px solid #374151;
+}
